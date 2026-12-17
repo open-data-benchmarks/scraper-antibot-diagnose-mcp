@@ -95,6 +95,19 @@ npx -y scraper-antibot-diagnose-mcp analyze --url https://shop.example.com/item 
 npx -y scraper-antibot-diagnose-mcp estimate --requests 10000 --captcha turnstile --url https://www.tiktok.com/@a/video/1
 ```
 
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Diagnose why https://example.com returned HTTP 403 with cf-mitigated: challenge and recommend the cheapest bypass fix."
+- "Analyze these HTTP 429 response headers offline and calculate monthly USD bypass cost for 100K requests."
+- "Check whether my Python requests UA matches Chrome TLS/JA3 fingerprint and show remediation steps."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y scraper-antibot-diagnose-mcp analyze --status 403 --body "cf-turnstile-response" --pretty
+```
+
 ## License
 
 MIT

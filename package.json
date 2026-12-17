@@ -20,7 +20,9 @@
     "akamai",
     "429-rate-limit",
     "tls-fingerprint",
-    "http-diagnostics"
+    "http-diagnostics",
+    "model-context-protocol",
+    "anti-bot-detection"
   ],
   "homepage": "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp",
   "repository": {
