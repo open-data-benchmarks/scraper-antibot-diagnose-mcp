@@ -1,0 +1,52 @@
+{
+  "name": "scraper-antibot-diagnose-mcp",
+  "version": "0.1.0",
+  "description": "Diagnose 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF signatures, rate-limit headers, and TLS mismatches via MCP or CLI.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "web-scraping",
+    "antibot",
+    "cloudflare",
+    "datadome",
+    "403",
+    "429",
+    "rate-limit",
+    "diagnostics"
+  ],
+  "homepage": "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Open Data Benchmarks",
+    "email": "tools@open-data-benchmarks.org"
+  },
+  "type": "module",
+  "bin": {
+    "scraper-antibot-diagnose-mcp": "./bin/scraper-antibot-diagnose-mcp.js"
+  },
+  "main": "./src/diagnose.js",
+  "exports": {
+    ".": "./src/diagnose.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/scraper-antibot-diagnose-mcp.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scraper-antibot-diagnose-mcp"
+version = "0.1.0"
+description = "Diagnose 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF signatures, rate-limit headers, and TLS mismatches via MCP or CLI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "Open Data Benchmarks", email = "tools@open-data-benchmarks.org" }
+]
+keywords = ["mcp", "scraping", "antibot", "cloudflare", "datadome", "403", "429", "diagnostics"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Debuggers",
+]
+dependencies = []
+
+[project.scripts]
+scraper-antibot-diagnose-mcp = "scraper_antibot_diagnose_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp"
+Repository = "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp"
+
+[tool.setuptools.packages.find]
+include = ["scraper_antibot_diagnose_mcp*"]
