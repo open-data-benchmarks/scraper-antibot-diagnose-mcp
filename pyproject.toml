@@ -4,19 +4,39 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scraper-antibot-diagnose-mcp"
-version = "0.1.0"
-description = "Diagnose 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF signatures, rate-limit headers, and TLS mismatches via MCP or CLI."
+version = "0.2.0"
+description = "Zero-dependency MCP server & CLI to diagnose 403/429 scraper blocks, Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF, rate-limit headers & TLS fingerprints."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 authors = [
   { name = "Open Data Benchmarks", email = "tools@open-data-benchmarks.org" }
 ]
-keywords = ["mcp", "scraping", "antibot", "cloudflare", "datadome", "403", "429", "diagnostics"]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "modelcontextprotocol",
+  "claude-code",
+  "cursor",
+  "web-scraping",
+  "antibot",
+  "cloudflare-403",
+  "datadome",
+  "perimeterx",
+  "akamai",
+  "429-rate-limit",
+  "tls-fingerprint",
+  "http-diagnostics"
+]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
   "Topic :: Internet :: WWW/HTTP",
   "Topic :: Software Development :: Debuggers",
 ]
@@ -28,6 +48,7 @@ scraper-antibot-diagnose-mcp = "scraper_antibot_diagnose_mcp.cli:main"
 [project.urls]
 Homepage = "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp"
 Repository = "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp"
+Issues = "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/issues"
 
 [tool.setuptools.packages.find]
 include = ["scraper_antibot_diagnose_mcp*"]

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { analyzeHttpResponse, diagnoseUrl, estimateBypassCost } from "../src/diagnose.js";
 import { startMcpStdioServer } from "../src/mcp.js";
+import { formatPrettyReport } from "../src/pretty.js";
 
 function parseArgs(argv) {
   const args = [...argv];
@@ -23,15 +24,24 @@ function parseArgs(argv) {
   return { positional, flags };
 }
 
+function outputResult(title, res, flags) {
+  const wantPretty = Boolean(flags.pretty) || (Boolean(process.stdout.isTTY) && !flags.json);
+  if (wantPretty) {
+    console.log(formatPrettyReport(title, res, { useColor: !process.env.NO_COLOR }));
+  } else {
+    console.log(JSON.stringify(res, null, 2));
+  }
+}
+
 function printHelp() {
-  console.log(`scraper-antibot-diagnose-mcp (v0.1.0)
+  console.log(`scraper-antibot-diagnose-mcp (v0.2.0)
 
 Usage:
   scraper-antibot-diagnose-mcp                 Start MCP server over stdio
   scraper-antibot-diagnose-mcp mcp             Start MCP server over stdio
-  scraper-antibot-diagnose-mcp diagnose <url> [--ua chrome|curl|python] [--arm a|b|c|d]
-  scraper-antibot-diagnose-mcp analyze --url <url> --status <code> [--headers JSON] [--body STR] [--arm a|b|c|d]
-  scraper-antibot-diagnose-mcp estimate [--requests 10000] [--captcha turnstile] [--url <platform_url>]
+  scraper-antibot-diagnose-mcp diagnose <url> [--ua chrome|curl|python] [--arm a|b|c|d] [--pretty|--json]
+  scraper-antibot-diagnose-mcp analyze --url <url> --status <code> [--headers JSON] [--body STR] [--pretty|--json]
+  scraper-antibot-diagnose-mcp estimate [--requests 10000] [--captcha turnstile] [--url <platform_url>] [--pretty|--json]
 `);
 }
 
@@ -60,7 +70,7 @@ async function main() {
       arm: flags.arm,
       customRef: flags.ref,
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("Anti-Bot Diagnosis", res, flags);
     return;
   }
   if (cmd === "analyze") {
@@ -77,7 +87,7 @@ async function main() {
       arm: flags.arm,
       customRef: flags.ref,
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("HTTP Response Analysis", res, flags);
     return;
   }
   if (cmd === "estimate") {
@@ -86,7 +96,7 @@ async function main() {
       captchaType: flags.captcha || "turnstile",
       platformUrl: flags.url,
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("Bypass Cost Estimate (USD)", res, flags);
     return;
   }
   printHelp();

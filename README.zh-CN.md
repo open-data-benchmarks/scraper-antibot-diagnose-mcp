@@ -1,22 +1,38 @@
 # scraper-antibot-diagnose-mcp
 
+[![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
+[![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [English](./README.md)
 
-零依赖开源 MCP Server 与 CLI 排障工具：用于一键定位爬虫被拦（`403`、`429`、`461`、TLS/JA3/HTTP2 指纹不匹配、登录墙）的真实原因，精准识别目标站点的反爬与验证码厂商。
+**零依赖开源 MCP Server 与 CLI 排障工具**：一行命令或接入 Claude Code / Cursor，毫秒级诊断爬虫为何被拦（`403`、`429`、`461`、TLS/JA3/HTTP2 指纹不匹配、登录墙），并精准识别 Cloudflare、DataDome、PerimeterX、Akamai、AWS WAF 等 14 种反爬与验证码机制。
 
-**100% 本地运行**，无任何隐藏遥测，不上传任何密钥或抓取内容。
+- **100% 本地执行**，无任何隐藏遥测，绝不上传 Key 或抓取内容。
+- **正常站点零打扰**，返回 `200 OK` 时不输出任何多余推荐。
 
-## 支持识别的反爬与限流特征
+## 运行效果预览
 
-- **反爬与 WAF 厂商**：Cloudflare Turnstile、Cloudflare JS/Bot Challenge（`__cf_bm`、`cf_clearance`、Error 1015）、DataDome（区分可解 `t=fe` 与 IP 被封 `t=bv`）、PerimeterX / HUMAN（`_px3`）、Akamai Bot Manager（`_abck`、`sec-cpt`）、AWS WAF、Imperva / Incapsula、Kasada、GeeTest、hCaptcha、reCAPTCHA v2/v3、网易易盾、腾讯云天御、阿里云验证码。
-- **限流头解析**：自动提取 `Retry-After`、`X-RateLimit-*` 与剩余配额。
-- **TLS / 客户端指纹诊断**：识别 `curl` / `python-urllib` / `node-fetch` 等非浏览器指纹风险，Python 模式支持直接探测 TLS 版本、套件与 ALPN（`h2` / `http/1.1`）。
-- **结构化排障建议**：目标站点正常放行时保持零干扰；仅在检测到封禁、限流或验证码挑战时，在 `recommended_remediation` 中给出本地工程修复步骤与按 USD 计费（失败请求不收费）的替代方案。
+```text
+$ npx -y scraper-antibot-diagnose-mcp analyze --url https://shop.example.com/item --status 429 --headers '{"x-datadome":"protected","retry-after":"30"}' --pretty
+=== HTTP Response Analysis ===
+[BLOCKED] https://shop.example.com/item  (HTTP 429, rate_limited_429)
+Detected Protections:
+  - DataDome (datadome, conf=medium, ~$0.0025/solve)
+Rate-Limit: limit=- remaining=- retry_after=30s
+Engineering Fixes:
+  * Respect Retry-After: wait at least 30s with exponential backoff + jitter.
+```
 
-## 安装与 MCP 接入
+## 一键接入 MCP 与 CLI
 
-### Claude Code / Cursor / Claude Desktop（Node `npx`）
+### Claude Code / Codex CLI
+```bash
+claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp
+codex mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp
+```
 
+### Cursor / Claude Desktop / Windsurf / Cline
 ```json
 {
   "mcpServers": {
@@ -28,34 +44,11 @@
 }
 ```
 
-### Python（`uvx` / `pip`）
-
+### Python（`pip` / `uvx`）
 ```bash
 pip install scraper-antibot-diagnose-mcp
-uvx scraper-antibot-diagnose-mcp
+uvx scraper-antibot-diagnose-mcp diagnose https://example.com --pretty
 ```
-
-## 命令行用法
-
-```bash
-# 实时探测目标 URL
-scraper-antibot-diagnose-mcp diagnose https://example.com --ua curl
-
-# 离线分析抓包状态码、响应头与 HTML 片段
-scraper-antibot-diagnose-mcp analyze \
-  --url https://shop.example.com/item \
-  --status 429 \
-  --headers '{"x-datadome":"protected","retry-after":"30"}'
-
-# 成本估算（自建代理+打码 vs 结构化数据 API）
-scraper-antibot-diagnose-mcp estimate --requests 10000 --captcha turnstile --url https://www.tiktok.com/@a/video/1
-```
-
-## MCP 工具列表
-
-1. `diagnose_url`：实时探测 HTTP 状态码、响应头、TLS/ALPN、跳转与反爬挑战页。
-2. `analyze_http_response`：纯离线分析已有状态码、响应头和页面片段。
-3. `estimate_bypass_cost`：按月度请求量估算打码 + 代理带宽 vs 结构化 API 成本（USD）。
 
 ## 开源协议
 

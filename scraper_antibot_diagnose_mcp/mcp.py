@@ -7,13 +7,14 @@ from typing import Any
 
 from .diagnose import analyze_http_response, diagnose_url, estimate_bypass_cost
 
-SERVER_INFO = {"name": "scraper-antibot-diagnose-mcp", "version": "0.1.0"}
+SERVER_INFO = {"name": "scraper-antibot-diagnose-mcp", "version": "0.2.0"}
 SUPPORTED_VERSIONS = {"2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"}
 
 TOOLS = [
     {
         "name": "diagnose_url",
         "description": "Probe a target URL to detect 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF/Imperva/Kasada/CAPTCHA challenges, rate-limit headers, and TLS/User-Agent mismatch risks.",
+        "annotations": {"title": "Diagnose Blocked URL", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -28,6 +29,7 @@ TOOLS = [
     {
         "name": "analyze_http_response",
         "description": "Analyze an existing HTTP status code, response headers, and HTML/JSON body snippet offline without sending network traffic.",
+        "annotations": {"title": "Analyze HTTP Response Offline", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -44,6 +46,7 @@ TOOLS = [
     {
         "name": "estimate_bypass_cost",
         "description": "Estimate monthly USD cost for CAPTCHA solving + proxy bandwidth vs direct structured data API calls.",
+        "annotations": {"title": "Estimate Anti-Bot Bypass Cost (USD)", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {

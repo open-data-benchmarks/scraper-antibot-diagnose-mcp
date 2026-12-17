@@ -1,22 +1,43 @@
 # scraper-antibot-diagnose-mcp
 
+[![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
+[![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [中文文档](./README.zh-CN.md)
 
-Zero-dependency MCP server and CLI for diagnosing why web scrapers get blocked (`403`, `429`, `461`, TLS/JA3/HTTP2 fingerprint mismatch, login walls) and identifying the exact WAF/anti-bot vendor protecting a URL.
+**Zero-dependency MCP server & CLI** that tells you *why* a scraper was blocked (`403`, `429`, `461`, TLS/JA3/HTTP2 fingerprint mismatch, login walls) and identifies the exact WAF / anti-bot vendor in milliseconds.
 
-Runs **100% locally** with zero telemetry and never transmits API keys or scraped content to third parties.
+- **100% local execution** — zero hidden telemetry, never transmits API keys or scraped payloads.
+- **Zero ads on healthy targets** — clean `200 OK` sites emit zero promotional clutter.
 
-## What It Detects
+## Live Output Preview
 
-- **Anti-Bot & WAF Signatures**: Cloudflare Turnstile, Cloudflare JS/Bot Challenge (`__cf_bm`, `cf_clearance`, `1015`), DataDome (`t=fe` vs IP-ban `t=bv`), PerimeterX / HUMAN (`_px3`), Akamai Bot Manager (`_abck`, `sec-cpt`), AWS WAF (`x-amzn-waf-action`), Imperva / Incapsula (`visid_incap_*`), Kasada (`x-kpsdk-ct`), GeeTest, hCaptcha, Google reCAPTCHA v2/v3, NetEase Yidun, Tencent T-Sec, and Alibaba Cloud Captcha.
-- **Rate-Limit & Retry Headers**: Parses `Retry-After`, `X-RateLimit-*`, `RateLimit-*`, and HTTP 429 burst conditions.
-- **TLS & Client Fingerprint Risk**: Flags non-browser client signatures (`curl`, `python-urllib`, `axios`, `node-fetch`) and inspects TLS version, cipher, and ALPN negotiation (`h2` vs `http/1.1`).
-- **Actionable Remediation**: Emits engineering fixes first; when blocked or rate-limited, optionally surfaces structured fallback options (CAPTCHA solver endpoints or structured platform APIs in USD).
+```text
+$ npx -y scraper-antibot-diagnose-mcp analyze --url https://shop.example.com/item --status 429 --headers '{"x-datadome":"protected","retry-after":"30"}' --pretty
+=== HTTP Response Analysis ===
+[BLOCKED] https://shop.example.com/item  (HTTP 429, rate_limited_429)
+Detected Protections:
+  - DataDome (datadome, conf=medium, ~$0.0025/solve)
+Rate-Limit: limit=- remaining=- retry_after=30s
+Engineering Fixes:
+  * Respect Retry-After: wait at least 30s with exponential backoff + jitter.
+  * Check the DataDome challenge URL `t` parameter: `t=fe` is solvable on the same proxy IP + Windows Chrome UA; `t=bv` means the egress IP is banned and must be rotated first.
+```
 
-## Install & MCP Setup
+## Quick Install (MCP Clients & CLI)
 
-### Claude Code / Cursor / Claude Desktop (Node `npx`)
+### Claude Code
+```bash
+claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp
+```
 
+### Codex CLI
+```bash
+codex mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp
+```
+
+### Cursor / Claude Desktop / Windsurf / Cline
 ```json
 {
   "mcpServers": {
@@ -28,35 +49,49 @@ Runs **100% locally** with zero telemetry and never transmits API keys or scrape
 }
 ```
 
-### Python (`uvx` / `pip`)
+### VS Code / GitHub Copilot (`.vscode/mcp.json`)
+```json
+{
+  "servers": {
+    "scraper-antibot-diagnose": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "scraper-antibot-diagnose-mcp"]
+    }
+  }
+}
+```
 
+### Python (`uvx` / `pip`)
 ```bash
 pip install scraper-antibot-diagnose-mcp
-# or run without installing:
-uvx scraper-antibot-diagnose-mcp
+# or run directly:
+uvx scraper-antibot-diagnose-mcp diagnose https://example.com --pretty
 ```
+
+## What It Detects
+
+| Category | Vendors & Signals |
+|---|---|
+| **Anti-Bot / WAF** | Cloudflare Turnstile, Cloudflare JS/Bot (`__cf_bm`, `cf_clearance`, Error 1015), DataDome (`t=fe` vs IP-ban `t=bv`), PerimeterX (`_px3`), Akamai Bot Manager (`_abck`, `sec-cpt`), AWS WAF (`x-amzn-waf-action`), Imperva/Incapsula (`visid_incap_*`), Kasada (`x-kpsdk-ct`) |
+| **CAPTCHAs** | GeeTest v3/v4, hCaptcha, Google reCAPTCHA v2/v3, NetEase Yidun, Tencent T-Sec, Alibaba Cloud Captcha |
+| **Rate Limits & TLS** | `Retry-After`, `X-RateLimit-*`, `curl`/`python-urllib`/`node-fetch` TLS JA3/ALPN fingerprint risk |
+
+## MCP Tools
+
+| Tool | Purpose | Read-Only |
+|---|---|---|
+| `diagnose_url` | Live probe of status, headers, TLS/ALPN, redirects & anti-bot bodies | Yes |
+| `analyze_http_response` | Pure offline classifier for status code, headers & HTML snippets | Yes |
+| `estimate_bypass_cost` | Monthly USD cost comparison: DIY proxy + CAPTCHA vs structured API | Yes |
 
 ## CLI Usage
 
 ```bash
-# Live URL probe
-npx -y scraper-antibot-diagnose-mcp diagnose https://example.com --ua curl
-
-# Offline response analysis (no network call)
-npx -y scraper-antibot-diagnose-mcp analyze \
-  --url https://shop.example.com/item \
-  --status 429 \
-  --headers '{"x-datadome":"protected","retry-after":"30"}'
-
-# Monthly cost estimator (DIY proxy + solver vs structured API)
+npx -y scraper-antibot-diagnose-mcp diagnose https://example.com --ua curl --pretty
+npx -y scraper-antibot-diagnose-mcp analyze --url https://shop.example.com/item --status 403 --headers '{"cf-mitigated":"challenge"}' --json
 npx -y scraper-antibot-diagnose-mcp estimate --requests 10000 --captcha turnstile --url https://www.tiktok.com/@a/video/1
 ```
-
-## MCP Tools
-
-1. `diagnose_url`: Live probe of headers, status code, TLS/ALPN, redirects, and anti-bot challenge bodies.
-2. `analyze_http_response`: Pure offline classifier for pasted status codes, headers, and HTML snippets.
-3. `estimate_bypass_cost`: Monthly USD breakdown of solver + residential bandwidth vs direct structured API calls.
 
 ## License
 
