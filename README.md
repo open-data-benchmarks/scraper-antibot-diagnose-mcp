@@ -1,5 +1,7 @@
 # scraper-antibot-diagnose-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/scraper-antibot-diagnose-mcp/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/scraper-antibot-diagnose-mcp)
+
 [![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -96,3 +98,5 @@ npx -y scraper-antibot-diagnose-mcp estimate --requests 10000 --captcha turnstil
 ## License
 
 MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->
