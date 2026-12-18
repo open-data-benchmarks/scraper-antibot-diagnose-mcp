@@ -63,3 +63,7 @@ MIT
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/architecture.svg" alt="scraper-antibot-diagnose-mcp 本地离线架构图" width="880" />
 </p>
+
+## 相关迁移与基准指南
+
+- [Oxylabs 与托管反爬接口替代方案对比](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-diag-a-b1) — 当本地 TLS/请求头修复遇到强 WAF 拦截时的托管方案实测对比。

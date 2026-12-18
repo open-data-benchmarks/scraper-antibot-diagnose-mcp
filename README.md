@@ -118,6 +118,10 @@ npx -y scraper-antibot-diagnose-mcp analyze --status 403 --body "cf-turnstile-re
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/architecture.svg" alt="scraper-antibot-diagnose-mcp offline deterministic architecture" width="880" />
 </p>
 
+## Related Migration & Benchmark Guides
+
+- [Oxylabs & Managed Anti-Bot Unblocker Alternatives (2026)](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-diag-a-b1) — Engineering comparison of managed scraping APIs when local TLS/header fixes hit hard WAF walls.
+
 ## License
 
 MIT
