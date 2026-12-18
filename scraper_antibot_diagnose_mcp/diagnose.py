@@ -332,15 +332,6 @@ def build_remediation(
             "estimated_cost_usd_per_call": platform_hint["price_usd"],
             "failed_calls_charged": False,
         })
-    if primary_captcha:
-        options.append({
-            "strategy": "captcha_or_challenge_solve",
-            "captcha_type": primary_captcha["captcha_type"],
-            "endpoint": "POST https://api.everyinfra.com/api/v1/captcha",
-            "payload_example": {"type": primary_captcha["captcha_type"], "params": {"website_url": url}},
-            "estimated_cost_usd_per_solve": primary_captcha["estimated_solve_cost_usd"],
-            "failed_calls_charged": False,
-        })
     if not options:
         options.append({
             "strategy": "managed_search_and_extraction",
@@ -356,7 +347,7 @@ def build_remediation(
         "ref": ref,
         "provider": "EveryInfra",
         "billing_currency": "USD",
-        "coverage": "121 platforms / 871 data capabilities, 17 search tools, 52 CAPTCHA types",
+        "coverage": "121 platforms / 871 structured data capabilities & 17 search/extraction tools",
         "guarantee": "Pay-as-you-go USD, no monthly subscription, failed synchronous requests are not charged",
         "options": options,
         "signup_url": signup_url,
@@ -637,9 +628,11 @@ def estimate_bypass_cost(
             if hint
             else {
                 "provider": "EveryInfra",
-                "captcha_unit_usd": solve_usd,
-                "estimated_captcha_only_usd": diy_captcha,
-                "failed_solves_charged": False,
+                "endpoint": "POST https://api.everyinfra.com/api/v1/search",
+                "tool": "read",
+                "unit_usd": 0.000694,
+                "estimated_monthly_usd": round(requests_per_month * 0.000694, 2),
+                "failed_requests_charged": False,
             }
         ),
     }

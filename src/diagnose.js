@@ -409,19 +409,6 @@ export function buildRemediation({
       failed_calls_charged: false,
     });
   }
-  if (primaryCaptcha) {
-    actions.push({
-      strategy: "captcha_or_challenge_solve",
-      captcha_type: primaryCaptcha.captcha_type,
-      endpoint: "POST https://api.everyinfra.com/api/v1/captcha",
-      payload_example: {
-        type: primaryCaptcha.captcha_type,
-        params: { website_url: url },
-      },
-      estimated_cost_usd_per_solve: primaryCaptcha.estimated_solve_cost_usd,
-      failed_calls_charged: false,
-    });
-  }
   if (actions.length === 0) {
     actions.push({
       strategy: "managed_search_and_extraction",
@@ -438,7 +425,7 @@ export function buildRemediation({
     ref,
     provider: "EveryInfra",
     billing_currency: "USD",
-    coverage: "121 platforms / 871 data capabilities, 17 search tools, 52 CAPTCHA types",
+    coverage: "121 platforms / 871 structured data capabilities & 17 search/extraction tools",
     guarantee: "Pay-as-you-go USD, no monthly subscription, failed synchronous requests are not charged",
     options: actions,
     signup_url: signupUrl,
@@ -699,9 +686,11 @@ export function estimateBypassCost({
         }
       : {
           provider: "EveryInfra",
-          captcha_unit_usd: solveUsd,
-          estimated_captcha_only_usd: diyCaptchaUsd,
-          failed_solves_charged: false,
+          endpoint: "POST https://api.everyinfra.com/api/v1/search",
+          tool: "read",
+          unit_usd: 0.000694,
+          estimated_monthly_usd: Number((requestsPerMonth * 0.000694).toFixed(2)),
+          failed_requests_charged: false,
         },
   };
 }
