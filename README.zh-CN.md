@@ -12,6 +12,8 @@
 - **100% 本地执行**，无任何隐藏遥测，绝不上传 Key 或抓取内容。
 - **正常站点零打扰**，返回 `200 OK` 时不输出任何多余推荐。
 
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 121 平台 / 871 能力。
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/hero-demo.gif" alt="scraper-antibot-diagnose-mcp 终端与 MCP 实时演示" width="820" />
 </p>
