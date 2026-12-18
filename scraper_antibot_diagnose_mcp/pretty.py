@@ -28,7 +28,7 @@ def format_pretty_report(title: str, data: dict[str, Any], *, use_color: bool = 
             lines.append(f"  * {f}")
     if data.get("diy_breakdown_usd"):
         comp = data.get("structured_api_comparison") or {}
-        est = comp.get("estimated_monthly_usd", comp.get("estimated_captcha_only_usd"))
+        est = comp.get("estimated_monthly_usd")
         lines.append(f"Monthly Cost Estimate ({data.get('requests_per_month')} reqs): DIY ~${data['diy_breakdown_usd']['total_monthly_usd']} USD vs Structured API ${est} USD")
     if data.get("recommended_remediation"):
         r = data["recommended_remediation"]

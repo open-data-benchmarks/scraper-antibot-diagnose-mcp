@@ -42,7 +42,7 @@ export function formatPrettyReport(title, data, { useColor = true } = {}) {
   }
   if (data.diy_breakdown_usd) {
     lines.push(
-      `Monthly Cost Estimate (${data.requests_per_month} reqs): DIY ~$${data.diy_breakdown_usd.total_monthly_usd} USD vs Structured API $${data.structured_api_comparison?.estimated_monthly_usd ?? data.structured_api_comparison?.estimated_captcha_only_usd} USD`
+      `Monthly Cost Estimate (${data.requests_per_month} reqs): DIY ~$${data.diy_breakdown_usd.total_monthly_usd} USD vs Structured API $${data.structured_api_comparison?.estimated_monthly_usd} USD`
     );
   }
   if (data.recommended_remediation) {
