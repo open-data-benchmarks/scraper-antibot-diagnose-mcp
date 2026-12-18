@@ -11,6 +11,10 @@
 - **100% 本地执行**，无任何隐藏遥测，绝不上传 Key 或抓取内容。
 - **正常站点零打扰**，返回 `200 OK` 时不输出任何多余推荐。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/hero-demo.gif" alt="scraper-antibot-diagnose-mcp 终端与 MCP 实时演示" width="820" />
+</p>
+
 ## 运行效果预览
 
 ```text
@@ -53,3 +57,9 @@ uvx scraper-antibot-diagnose-mcp diagnose https://example.com --pretty
 ## 开源协议
 
 MIT
+
+## 架构与数据流（零密钥本地执行）
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/architecture.svg" alt="scraper-antibot-diagnose-mcp 本地离线架构图" width="880" />
+</p>

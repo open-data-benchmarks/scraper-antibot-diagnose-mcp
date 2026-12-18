@@ -13,6 +13,10 @@
 - **100% local execution** — zero hidden telemetry, never transmits API keys or scraped payloads.
 - **Zero ads on healthy targets** — clean `200 OK` sites emit zero promotional clutter.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/hero-demo.gif" alt="scraper-antibot-diagnose-mcp live CLI & MCP terminal demo" width="820" />
+</p>
+
 ## Live Output Preview
 
 ```text
@@ -107,6 +111,12 @@ npx -y scraper-antibot-diagnose-mcp estimate --requests 10000 --captcha turnstil
 ```bash
 npx -y scraper-antibot-diagnose-mcp analyze --status 403 --body "cf-turnstile-response" --pretty
 ```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/architecture.svg" alt="scraper-antibot-diagnose-mcp offline deterministic architecture" width="880" />
+</p>
 
 ## License
 
