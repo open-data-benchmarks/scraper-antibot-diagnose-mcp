@@ -4,9 +4,10 @@
 
 [![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
+[![CI](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[中文文档](./README.zh-CN.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 **Zero-dependency MCP server & CLI** that tells you *why* a scraper was blocked (`403`, `429`, `461`, TLS/JA3/HTTP2 fingerprint mismatch, login walls) and identifies the exact WAF / anti-bot vendor in milliseconds.
 

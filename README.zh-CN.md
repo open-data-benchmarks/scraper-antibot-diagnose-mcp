@@ -2,9 +2,10 @@
 
 [![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
+[![CI](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[English](./README.md)
+[English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 **零依赖开源 MCP Server 与 CLI 排障工具**：一行命令或接入 Claude Code / Cursor，毫秒级诊断爬虫为何被拦（`403`、`429`、`461`、TLS/JA3/HTTP2 指纹不匹配、登录墙），并精准识别 Cloudflare、DataDome、PerimeterX、Akamai、AWS WAF 等 14 种反爬与验证码机制。
 

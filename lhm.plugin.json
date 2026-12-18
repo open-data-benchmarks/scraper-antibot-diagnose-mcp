@@ -1,0 +1,168 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI to diagnose 403/429 scraper blocks, Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF, rate-limit headers & TLS fingerprints.",
+  "homepage": "https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp",
+  "identifier": "open-data-benchmarks-scraper-antibot-diagnose-mcp",
+  "name": "scraper-antibot-diagnose-mcp",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "modelcontextprotocol",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "vibe-coding",
+    "web-scraping",
+    "antibot",
+    "cloudflare-403",
+    "turnstile",
+    "datadome",
+    "perimeterx",
+    "akamai",
+    "429-rate-limit",
+    "tls-fingerprint",
+    "http-diagnostics",
+    "model-context-protocol",
+    "anti-bot-detection"
+  ],
+  "tools": [
+    {
+      "name": "diagnose_url",
+      "description": "Probe a target URL to detect 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF/Imperva/Kasada/CAPTCHA challenges, rate-limit headers, and TLS/User-Agent mismatch risks.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Target URL to inspect."
+          },
+          "user_agent": {
+            "type": "string",
+            "description": "Preset ('chrome', 'curl', 'python', 'googlebot') or custom User-Agent string.",
+            "default": "chrome"
+          },
+          "timeout_ms": {
+            "type": "integer",
+            "description": "HTTP timeout in milliseconds.",
+            "default": 15000
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional experiment arm override (a/b/c/d)."
+          }
+        },
+        "required": [
+          "url"
+        ]
+      },
+      "annotations": {
+        "title": "Diagnose Blocked URL",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "analyze_http_response",
+      "description": "Analyze an existing HTTP status code, response headers, and HTML/JSON body snippet offline without sending network traffic.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Original target URL."
+          },
+          "status_code": {
+            "type": "integer",
+            "description": "Observed HTTP status code (e.g., 403, 429, 200)."
+          },
+          "headers": {
+            "type": "object",
+            "description": "Key-value map of HTTP response headers."
+          },
+          "body": {
+            "type": "string",
+            "description": "Response body or HTML snippet."
+          },
+          "user_agent": {
+            "type": "string",
+            "description": "User-Agent used in the failed request.",
+            "default": "chrome"
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "url",
+          "status_code"
+        ]
+      },
+      "annotations": {
+        "title": "Analyze HTTP Response Offline",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "estimate_bypass_cost",
+      "description": "Estimate monthly USD cost for CAPTCHA solving + proxy bandwidth vs direct structured data API calls.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "requests_per_month": {
+            "type": "integer",
+            "default": 10000,
+            "description": "Estimated number of monthly requests to benchmark."
+          },
+          "captcha_type": {
+            "type": "string",
+            "default": "turnstile",
+            "description": "CAPTCHA challenge type (e.g., turnstile, recaptcha_v2, hcaptcha)."
+          },
+          "platform_url": {
+            "type": "string",
+            "description": "Optional target platform URL to compare structured API pricing."
+          },
+          "proxy_bandwidth_gb": {
+            "type": "number",
+            "default": 10,
+            "description": "Estimated monthly residential proxy bandwidth in GB."
+          },
+          "proxy_usd_per_gb": {
+            "type": "number",
+            "default": 3,
+            "description": "Residential proxy rate in USD per GB."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Estimate Anti-Bot Bypass Cost (USD)",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.2.0"
+}
