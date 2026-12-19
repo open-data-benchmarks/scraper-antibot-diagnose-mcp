@@ -25,3 +25,8 @@ npx -y scraper-antibot-diagnose-mcp diagnose https://example.com --status 403
 - Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/en/mcp-server?ref=d2-diag-gh-b1
 - Full API reference: https://everyinfra.com/en/docs
 - Hosted HTTP MCP: `https://api.everyinfra.com/mcp`
+
+## Zero-Signup Live Sandbox
+- Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-diag-gh-b1","client_name":"scraper-antibot-diagnose-mcp"}`
+- Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
+- Docs: https://everyinfra.com/en/docs
