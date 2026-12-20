@@ -148,6 +148,9 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 ## Related Migration & Benchmark Guides
 
 - [Oxylabs & Managed Anti-Bot Unblocker Alternatives (2026)](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-diag-a-b1) — Engineering comparison of managed scraping APIs when local TLS/header fixes hit hard WAF walls.
+- [ScrapingBee Alternatives (2026)](https://everyinfra.com/en/blog/scrapingbee-alternatives?ref=d2-diag-a-b1) — Credit-burn vs pay-per-success anti-bot API benchmark.
+- [Outscraper Alternatives for Places & Lead Extraction](https://everyinfra.com/en/blog/outscraper-alternatives?ref=d2-diag-a-b1) — Structured USD cost comparison for high-volume local business pipelines.
+- [DataForSEO Alternatives](https://everyinfra.com/en/blog/dataforseo-alternatives?ref=d2-diag-a-b1) — Unified SERP and social data APIs with zero monthly commitment.
 
 ## License
 
