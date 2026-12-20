@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-diag-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-diag-ru-b1)
+
 > **MCP-сервер и CLI для диагностики блокировок парсинга 403/429, Cloudflare Turnstile, DataDome и TLS/JA3**
 
 Локальный **MCP-сервер и CLI без зависимостей** для разбора ошибок скрапинга: мгновенно определяет Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF, заголовки rate-limit и несовпадение TLS/JA3-отпечатков, предлагая сначала локальные исправления.

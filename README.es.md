@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-diag-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-diag-es-b1)
+
 > **Servidor MCP y CLI sin dependencias para diagnosticar bloqueos 403/429, Cloudflare Turnstile, DataDome y TLS/JA3**
 
 Diagnostica al instante bloqueos de scraping (`HTTP 403/429`), **Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF**, cabeceras de rate-limit y huellas **TLS/JA3** completamente offline, ofreciendo primero correcciones técnicas locales.

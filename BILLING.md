@@ -1,0 +1,17 @@
+# Pay-As-You-Go USD Billing Reference
+
+**EveryInfra (`everyinfra.com`)** is strictly pay-as-you-go in **USD** (`$0/mo` subscription floor, failed requests billed at **`$0.00`**, unified REST API & Hosted MCP across **126 platforms / 954 endpoints**, commercial US LLC invoice available inside the dashboard).
+
+| Tier | Representative Endpoints | Rate (USD / 1,000 calls) | Zero-Signup Sandbox (`<= $0.006/call`) |
+|---|---|---:|---|
+| Core Social & Transcripts | YouTube / TikTok / Instagram / Douyin | `$0.56 – $3.00` | Yes |
+| Search & Discovery | Reddit / Google Maps / SERP / Pinduoduo Search | `$3.00 – $5.56` | Yes |
+| Xiaohongshu (RedNote) | 20 standard sync endpoints | `$5.56` | Yes |
+| High-Tier Feeds & Reviews | Pinduoduo `reviews` (`$16.67`), Pugongying (`$16.00`) | `$10.00 – $30.00` | Funded key required |
+
+## Zero-Signup Sandbox
+
+- Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token`
+- Allowance: **30 calls or 5 US cents of usage** (`24h` TTL, no credit card required)
+- **Get API Key in 1 Click (`/app`)**: [https://everyinfra.com/app?ref=d2-diag-bill-b1](https://everyinfra.com/app?ref=d2-diag-bill-b1)
+- **Full API Documentation**: [https://everyinfra.com/en/docs?ref=d2-diag-bill-b1](https://everyinfra.com/en/docs?ref=d2-diag-bill-b1)

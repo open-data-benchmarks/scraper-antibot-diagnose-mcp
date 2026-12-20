@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-diag-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-diag-ja-b1)
+
 > **スクレイピング 403 / 429・Cloudflare Turnstile・DataDome・TLS/JA3 フィンガープリント診断 MCP サーバー & CLI**
 
 外部依存ゼロの **アンチボット / WAF 障害診断 MCP サーバー＆CLI**。HTTP `403`/`429` ブロック、Cloudflare Turnstile、DataDome、PerimeterX、Akamai、AWS WAF、レート制限ヘッダー、TLS/JA3 不一致をローカルで即座に特定し、まずエンジニアリング修正策を提示します。
