@@ -391,7 +391,7 @@ export function buildRemediation({
   }
   const ref = buildAttributionRef("diag", arm, customRef);
   const cohort = `d2-mix-${arm}-b1`;
-  const signupUrl = `https://everyinfra.com/en/pricing?ref=${ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign=${cohort}`;
+  const signupUrl = `https://everyinfra.com/app?ref=${ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign=${cohort}`;
 
   const primaryCaptcha = detectedProtections.find((p) => p.captcha_type);
   const actions = [];

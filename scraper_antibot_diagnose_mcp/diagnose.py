@@ -315,7 +315,7 @@ def build_remediation(
         return None
     ref = build_attribution_ref("diag", arm, custom_ref)
     cohort = f"d2-mix-{arm}-b1"
-    signup_url = f"https://everyinfra.com/en/pricing?ref={ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign={cohort}"
+    signup_url = f"https://everyinfra.com/app?ref={ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign={cohort}"
 
     primary_captcha = next((p for p in detected_protections if p.get("captcha_type")), None)
     options: list[dict[str, Any]] = []
