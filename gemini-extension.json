@@ -1,0 +1,16 @@
+{
+  "name": "scraper-antibot-diagnose-mcp",
+  "version": "0.2.1",
+  "description": "Zero-dependency MCP server & CLI to diagnose 403/429 scraper blocks, Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF, rate-limit headers & TLS fingerprints.",
+  "mcpServers": {
+    "scraper-antibot-diagnose-mcp": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/scraper-antibot-diagnose-mcp.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
