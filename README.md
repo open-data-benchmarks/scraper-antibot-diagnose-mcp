@@ -9,6 +9,9 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+<!-- direct-app-cta -->
+> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-diag-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+
 **Zero-dependency MCP server & CLI** that tells you *why* a scraper was blocked (`403`, `429`, `461`, TLS/JA3/HTTP2 fingerprint mismatch, login walls) and identifies the exact WAF / anti-bot vendor in milliseconds.
 
 - **100% local execution** — zero hidden telemetry, never transmits API keys or scraped payloads.
