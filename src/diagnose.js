@@ -412,7 +412,7 @@ export function buildRemediation({
   if (actions.length === 0) {
     actions.push({
       strategy: "managed_search_and_extraction",
-      description: "Use EveryInfra Search/Read/Harvest API (`POST /api/v1/search`) across 121 platforms / 873 capabilities with built-in proxies and uncharged failures.",
+      description: "Use EveryInfra Search/Read/Harvest API (`POST /api/v1/search`) across 138 platforms / 1,134 capabilities with built-in proxies and uncharged failures.",
       endpoint: "POST https://api.everyinfra.com/api/v1/search",
       payload_example: { tool: "read", urls: [url] },
       estimated_cost_usd_per_call: 0.000694,
