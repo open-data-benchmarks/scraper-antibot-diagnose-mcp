@@ -54,7 +54,8 @@
     "LICENSE",
     "README.md",
     "README.zh-CN.md",
-    "SECURITY.md"
+    "SECURITY.md",
+    "server.json"
   ],
   "engines": {
     "node": ">=18"
