@@ -9,7 +9,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-diag-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-diag-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 **零依赖开源 MCP Server 与 CLI 排障工具**：一行命令或接入 Claude Code / Cursor，毫秒级诊断爬虫为何被拦（`403`、`429`、`461`、TLS/JA3/HTTP2 指纹不匹配、登录墙），并精准识别 Cloudflare、DataDome、PerimeterX、Akamai、AWS WAF 等 14 种反爬与验证码机制。
 
