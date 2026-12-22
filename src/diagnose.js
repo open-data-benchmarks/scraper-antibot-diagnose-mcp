@@ -425,7 +425,7 @@ export function buildRemediation({
     ref,
     provider: "EveryInfra",
     billing_currency: "USD",
-    coverage: "121 platforms / 873 structured data capabilities & 17 search/extraction tools",
+    coverage: "145 platforms / 1,269 structured data capabilities & 17 AI search tools",
     guarantee: "Pay-as-you-go USD, no monthly subscription, failed synchronous requests are not charged",
     options: actions,
     signup_url: signupUrl,

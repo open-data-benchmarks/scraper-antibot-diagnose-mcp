@@ -156,4 +156,13 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 MIT
 
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-diag-g1-b2)):
+
+- [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-diag-g1-b2)
+- [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-diag-g1-b2)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
+
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->
