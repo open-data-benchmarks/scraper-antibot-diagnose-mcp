@@ -22,7 +22,7 @@ npx -y scraper-antibot-diagnose-mcp diagnose https://example.com --status 403
 
 ## Documentation & Pricing
 
-- Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/en/mcp-server?ref=d2-diag-gh-b1
+- Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/app?ref=d2-diag-gh-b1
 - Full API reference: https://everyinfra.com/en/docs
 - Hosted HTTP MCP: `https://api.everyinfra.com/mcp`
 
