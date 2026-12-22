@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-diag-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-diag-ru-b1)
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-diag-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-diag-ru-b1)
 
 > **MCP-сервер и CLI для диагностики блокировок парсинга 403/429, Cloudflare Turnstile, DataDome и TLS/JA3**
 
@@ -53,6 +53,6 @@ npx -y scraper-antibot-diagnose-mcp cost --volume 100000 --protection cloudflare
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Регистрация](https://everyinfra.com/en/pricing?ref=d2-diag-a-b1).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Регистрация](https://everyinfra.com/app?ref=d2-diag-a-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->

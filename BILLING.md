@@ -14,4 +14,4 @@
 - Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token`
 - Allowance: **30 calls or 5 US cents of usage** (`24h` TTL, no credit card required)
 - **Get API Key in 1 Click (`/app`)**: [https://everyinfra.com/app?ref=d2-diag-bill-b1](https://everyinfra.com/app?ref=d2-diag-bill-b1)
-- **Full API Documentation**: [https://everyinfra.com/en/docs?ref=d2-diag-bill-b1](https://everyinfra.com/en/docs?ref=d2-diag-bill-b1)
+- **Full API Documentation**: [https://everyinfra.com/app?ref=d2-diag-bill-b1](https://everyinfra.com/app?ref=d2-diag-bill-b1)
