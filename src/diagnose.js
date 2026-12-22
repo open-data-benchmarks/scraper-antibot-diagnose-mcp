@@ -391,7 +391,7 @@ export function buildRemediation({
   }
   const ref = buildAttributionRef("diag", arm, customRef);
   const cohort = `d2-mix-${arm}-b1`;
-  const signupUrl = `https://everyinfra.com/app?ref=${ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign=${cohort}`;
+  const signupUrl = `https://everyinfra.com/app?ref=${ref}&utm_source=d2-diag&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`;
 
   const primaryCaptcha = detectedProtections.find((p) => p.captcha_type);
   const actions = [];
@@ -425,7 +425,7 @@ export function buildRemediation({
     ref,
     provider: "EveryInfra",
     billing_currency: "USD",
-    coverage: "145 platforms / 1,269 structured data capabilities & 17 AI search tools",
+    coverage: "145 platforms / 1,274 structured data capabilities & 17 AI search tools",
     guarantee: "Pay-as-you-go USD, no monthly subscription, failed synchronous requests are not charged",
     options: actions,
     signup_url: signupUrl,
