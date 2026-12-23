@@ -1,23 +1,18 @@
 # scraper-antibot-diagnose-mcp
 
+[![npm](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp) [![PyPI](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/) [![CI](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `HTTP 403 cf-mitigated / 429 / DataDome / TLS JA3 block` → **Diagnose locally in 1s, or switch to structured JSON (`156` platforms / `1,595` endpoints + `17` AI search tools, USD from `$0.56/1K`)**.
+
+```bash
+npx -y scraper-antibot-diagnose-mcp diagnose https://target.example.com
+export EVERYINFRA_API_KEY="ei_live_paste_key_from_app"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"tiktok","action":"profile","params":{"username":"tiktok"}}'
+```
+
+> **Run line 3 in 30 seconds:** **[Get Bearer API Key (`/app`) →](https://everyinfra.com/app?ref=d2-diag-app-b2&ui_locales=en)** — `$0/mo` subscription, USD pay-as-you-go from `$0.56/1K`, non-expiring top-ups from `$10` (`422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/scraper-antibot-diagnose-mcp/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/scraper-antibot-diagnose-mcp)
-
-[![npm version](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp)
-[![PyPI version](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/)
-[![CI](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
-
-<!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-diag-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
-
-**Zero-dependency MCP server & CLI** that tells you *why* a scraper was blocked (`403`, `429`, `461`, TLS/JA3/HTTP2 fingerprint mismatch, login walls) and identifies the exact WAF / anti-bot vendor in milliseconds.
-
-- **100% local execution** — zero hidden telemetry, never transmits API keys or scraped payloads.
-- **Zero ads on healthy targets** — clean `200 OK` sites emit zero promotional clutter.
-
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/hero-demo.gif" alt="scraper-antibot-diagnose-mcp live CLI & MCP terminal demo" width="820" />
