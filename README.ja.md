@@ -53,6 +53,6 @@ npx -y scraper-antibot-diagnose-mcp cost --volume 100000 --protection cloudflare
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [アカウント作成](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（160 プラットフォーム / 1,713 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [アカウント作成](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->
