@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-diag-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-diag-es-b1&ui_locales=en)
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas síncronas fallidas sin cobro, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-diag-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / pay-as-you-go USD** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-diag-es-b1&ui_locales=en)
 
 > **Servidor MCP y CLI sin dependencias para diagnosticar bloqueos 403/429, Cloudflare Turnstile, DataDome y TLS/JA3**
 
@@ -53,6 +53,6 @@ npx -y scraper-antibot-diagnose-mcp cost --volume 100000 --protection cloudflare
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (171 plataformas / 1,753 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Crear cuenta](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (176 plataformas / 1,785 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Crear cuenta](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en).
 
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->

@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-diag-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
+> **1クリックでAPIキー取得（月額`$0`・同期失敗時は非課金・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-diag-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / pay-as-you-go USD、`POST /api/v1/sandbox/token`）
 
 > **スクレイピング 403 / 429・Cloudflare Turnstile・DataDome・TLS/JA3 フィンガープリント診断 MCP サーバー & CLI**
 
@@ -53,6 +53,6 @@ npx -y scraper-antibot-diagnose-mcp cost --volume 100000 --protection cloudflare
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（171 プラットフォーム / 1,753 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [アカウント作成](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,785 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [アカウント作成](https://everyinfra.com/app?ref=d2-diag-a-b1&ui_locales=en)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->

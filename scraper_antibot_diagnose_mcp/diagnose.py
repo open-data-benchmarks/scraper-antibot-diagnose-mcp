@@ -335,7 +335,7 @@ def build_remediation(
     if not options:
         options.append({
             "strategy": "managed_search_and_extraction",
-            "description": "Use EveryInfra Search/Read/Harvest API (`POST /api/v1/search`) across 171 platforms / 1,753 capabilities with built-in proxies and uncharged failures.",
+            "description": "Use EveryInfra Search/Read/Harvest API (`POST /api/v1/search`) across 176 platforms / 1,785 data capabilities with built-in proxies and uncharged failures.",
             "endpoint": "POST https://api.everyinfra.com/api/v1/search",
             "payload_example": {"tool": "read", "urls": [url]},
             "estimated_cost_usd_per_call": 0.000694,
@@ -347,7 +347,7 @@ def build_remediation(
         "ref": ref,
         "provider": "EveryInfra",
         "billing_currency": "USD",
-        "coverage": "156 platforms / 1,595 structured data capabilities & 17 AI search tools",
+        "coverage": "176 platforms / 1,785 data capabilities & 17 AI search tools",
         "guarantee": "Pay-as-you-go USD, no monthly subscription, failed synchronous requests are not charged",
         "options": options,
         "signup_url": signup_url,

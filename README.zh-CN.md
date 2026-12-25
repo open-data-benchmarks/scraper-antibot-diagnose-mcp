@@ -9,14 +9,14 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-diag-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 同步调用失败不收费 · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-diag-zh-b1&ui_locales=en) · 或免注册即买即用 Key（`$10` 起，[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-zh-b1)，余额永不过期）
 
 **零依赖开源 MCP Server 与 CLI 排障工具**：一行命令或接入 Claude Code / Cursor，毫秒级诊断爬虫为何被拦（`403`、`429`、`461`、TLS/JA3/HTTP2 指纹不匹配、登录墙），并精准识别 Cloudflare、DataDome、PerimeterX、Akamai、AWS WAF 等 14 种反爬与验证码机制。
 
 - **100% 本地执行**，无任何隐藏遥测，绝不上传 Key 或抓取内容。
 - **正常站点零打扰**，返回 `200 OK` 时不输出任何多余推荐。
 
-> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 171 平台 / 1,753 能力。
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，同步调用失败不收费）** — 统一 REST 与 Hosted MCP，覆盖 176 平台 / 1,785 能力。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/main/assets/hero-demo.gif" alt="scraper-antibot-diagnose-mcp 终端与 MCP 实时演示" width="820" />
