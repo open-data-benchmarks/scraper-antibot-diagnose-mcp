@@ -1,6 +1,6 @@
 # Pay-As-You-Go USD Billing Reference
 
-**EveryInfra (`everyinfra.com`)** is strictly pay-as-you-go in **USD** (`$0/mo` subscription floor, Failed sync calls aren't charged, unified REST API & Hosted MCP across **176 platforms / 1,785 data capabilities**, commercial US LLC invoice available inside the dashboard).
+**EveryInfra (`everyinfra.com`)** is strictly pay-as-you-go in **USD** (`$0/mo` subscription floor, Failed synchronous calls are not charged, unified REST API & Hosted MCP across **176 platforms / 1,818 data capabilities**, commercial US LLC invoice available inside the dashboard).
 
 | Tier | Representative Endpoints | Rate (USD / 1,000 calls) | Zero-Signup Sandbox (`<= $0.006/call`) |
 |---|---|---:|---|
