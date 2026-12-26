@@ -5,7 +5,7 @@ description: Diagnose HTTP 403/429/461 scraping blocks, identify WAF/anti-bot ve
 
 # scraper-antibot-diagnose-mcp
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 176 platforms / 1,818 data capabilities.**
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 176 platforms / 1,820 data capabilities.**
 
 ## Quick Start
 
@@ -22,7 +22,7 @@ npx -y scraper-antibot-diagnose-mcp diagnose https://example.com --status 403
 
 ## Documentation & Pricing
 
-- Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/app?ref=d2-diag-gh-b1&ui_locales=en
+- Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227
 - Full API reference: https://everyinfra.com/en/docs
 - Hosted HTTP MCP: `https://api.everyinfra.com/mcp`
 

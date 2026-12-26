@@ -1,6 +1,6 @@
 # Pay-As-You-Go USD Billing Reference
 
-**EveryInfra (`everyinfra.com`)** is strictly pay-as-you-go in **USD** (`$0/mo` subscription floor, Failed synchronous calls are not charged, unified REST API & Hosted MCP across **176 platforms / 1,818 data capabilities**, commercial US LLC invoice available inside the dashboard).
+**EveryInfra (`everyinfra.com`)** is strictly pay-as-you-go in **USD** (`$0/mo` subscription floor, Failed synchronous calls are not charged, unified REST API & Hosted MCP across **176 platforms / 1,820 data capabilities**, commercial US LLC invoice available inside the dashboard).
 
 | Tier | Representative Endpoints | Rate (USD / 1,000 calls) | Zero-Signup Sandbox (`<= $0.006/call`) |
 |---|---|---:|---|
@@ -13,5 +13,5 @@
 
 - Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token`
 - Allowance: **pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid)** (`24h` TTL, no credit card required)
-- **Get API Key in 1 Click (`/app`)**: [https://everyinfra.com/app?ref=d2-diag-bill-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-diag-bill-b1&ui_locales=en)
-- **Full API Documentation**: [https://everyinfra.com/app?ref=d2-diag-bill-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-diag-bill-b1&ui_locales=en)
+- **Get API Key in 1 Click (`/app`)**: [https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227)
+- **Full API Documentation**: [https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227)
