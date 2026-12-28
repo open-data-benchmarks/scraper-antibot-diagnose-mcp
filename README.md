@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/scraper-antibot-diagnose-mcp)](https://www.npmjs.com/package/scraper-antibot-diagnose-mcp) [![PyPI](https://img.shields.io/pypi/v/scraper-antibot-diagnose-mcp)](https://pypi.org/project/scraper-antibot-diagnose-mcp/) [![CI](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `HTTP 403 cf-mitigated / 429 / DataDome / TLS JA3 block` → **Diagnose locally in 1s, or switch to structured JSON (`176` platforms / `1,826` capabilities + `17` AI search tools, USD from `$0.56/1K`)**.
+**Pain → Fix:** `HTTP 403 cf-mitigated / 429 / DataDome / TLS JA3 block` → **Diagnose locally in 1s, or switch to structured JSON (`178` platforms / `1,830` capabilities + `17` AI search tools, USD from `$0.56/1K`)**.
 
 ```bash
 npx -y scraper-antibot-diagnose-mcp diagnose https://target.example.com
@@ -154,7 +154,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,826 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227)):
+Verified against EveryInfra's live catalog (**178 platforms / 1,830 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-diag-g1-b2)
 - [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-diag-g1-b2)
