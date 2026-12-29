@@ -5,7 +5,7 @@ description: Diagnose HTTP 403/429/461 scraping blocks, identify WAF/anti-bot ve
 
 # scraper-antibot-diagnose-mcp
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 182 platforms / 1,842 data capabilities.**
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 183 platforms / 1,872 data capabilities.**
 
 ## Quick Start
 
