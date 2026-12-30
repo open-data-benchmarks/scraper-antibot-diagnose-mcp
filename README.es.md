@@ -53,6 +53,6 @@ npx -y scraper-antibot-diagnose-mcp cost --volume 100000 --protection cloudflare
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (178 plataformas / 1,872 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Crear cuenta](https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (178 plataformas / 1,873 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-diag-a-b1) · [Crear cuenta](https://everyinfra.com/en/mcp-server?ref=d2-diag-mcp-1227).
 
 <!-- mcp-name: io.github.open-data-benchmarks/scraper-antibot-diagnose-mcp -->
