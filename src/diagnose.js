@@ -434,13 +434,13 @@ export function buildRemediation({
   if (arm === "a") {
     base.trigger = "error_triggered_pain_point";
     base.hook = "Free 30-call Coding Agent sandbox ready (no-registration endpoint spec) or pay-as-you-go console key";
-    base.sandbox_endpoint = "https://api.everyinfra.com/v1/sandbox/token";
+    base.sandbox_endpoint = "https://api.everyinfra.com/api/v1/sandbox/token";
   } else if (arm === "b") {
     base.trigger = "error_triggered_rate_limit_or_block";
     base.hook = rateLimitInfo?.rate_limited_headers_present
       ? "Hit 429/WAF bottleneck: switch blocked URLs to EveryInfra managed endpoints with 30-call sandbox"
       : "Blocked by anti-bot challenge: offload solve/scrape with 30-call sandbox";
-    base.sandbox_endpoint = "https://api.everyinfra.com/v1/sandbox/token";
+    base.sandbox_endpoint = "https://api.everyinfra.com/api/v1/sandbox/token";
   } else if (arm === "c") {
     base.trigger = isBlocked ? "comparison_on_block" : "baseline_comparison_summary";
     base.hook = "Side-by-side reliability check: compare local DIY proxy+solver overhead vs EveryInfra pay-per-success ($2 trial credit available on request)";

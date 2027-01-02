@@ -355,7 +355,7 @@ def build_remediation(
     if arm == "a":
         base["trigger"] = "error_triggered_pain_point"
         base["hook"] = "Free 30-call Coding Agent sandbox ready (no-registration endpoint spec) or pay-as-you-go console key"
-        base["sandbox_endpoint"] = "https://api.everyinfra.com/v1/sandbox/token"
+        base["sandbox_endpoint"] = "https://api.everyinfra.com/api/v1/sandbox/token"
     elif arm == "b":
         base["trigger"] = "error_triggered_rate_limit_or_block"
         base["hook"] = (
@@ -363,7 +363,7 @@ def build_remediation(
             if rate_limit_info.get("rate_limited_headers_present")
             else "Blocked by anti-bot challenge: offload solve/scrape with 30-call sandbox"
         )
-        base["sandbox_endpoint"] = "https://api.everyinfra.com/v1/sandbox/token"
+        base["sandbox_endpoint"] = "https://api.everyinfra.com/api/v1/sandbox/token"
     elif arm == "c":
         base["trigger"] = "comparison_on_block" if is_blocked else "baseline_comparison_summary"
         base["hook"] = "Side-by-side reliability check: compare local DIY proxy+solver overhead vs EveryInfra pay-per-success ($2 trial credit available on request)"
